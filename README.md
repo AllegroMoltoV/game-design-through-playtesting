@@ -1,5 +1,7 @@
 # Game Design Through Playtesting
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/game-design-through-playtesting)
+
 A game design skill for coding agents. Start with a moment of play, predict what a player might try next, and check the prediction against the game and a human playtest.
 
 ## Try a design review
@@ -25,3 +27,11 @@ Design reviews can start from a scene description. Implementation and automated 
 ## License
 
 [MIT](LICENSE) © 2026 AllegroMoltoV
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/game-design-through-playtesting).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
